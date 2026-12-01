@@ -143,7 +143,7 @@ const translations: Record<string, string> = {
     'Exception Flow': 'Ausnahmefluss',
     'Expanded Subprocess': 'Aufgeklappter Teilprozess',
     'Listener is notified for all kinds of events':
-        'Ereignis wird für alle Arten von Ereignissen benachrichtigt',
+        'Listener wird bei allen Arten von Ereignissen benachrichtigt',
     'Must provide a standard event': 'Muss ein Standardereignis bereitstellen',
     'receive messages.': 'Nachrichten empfangen.',
     'Repetition Rule': 'Wiederholungsregel',
