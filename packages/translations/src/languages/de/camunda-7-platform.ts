@@ -150,8 +150,8 @@ const translations: Record<string, string> = {
     'Required Rule': 'Erforderliche Regel',
     'Show Standard Event': 'Standardereignis anzeigen',
     'Standard Event': 'Standardereignis',
-    'Variable Listener': 'Variablen-Ereignis',
-    'Variable Listeners': 'Variablen-Ereignisse',
+    'Variable Listener': 'Variablen-Listener',
+    'Variable Listeners': 'Variablen-Listener',
     'Create new BPMN Diagram (Camunda Platform)':
         'Neues BPMN-Diagramm erstellen (Camunda Platform)',
     Copy: 'Kopieren',
