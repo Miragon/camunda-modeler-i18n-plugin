@@ -143,15 +143,15 @@ const translations: Record<string, string> = {
     'Exception Flow': 'Ausnahmefluss',
     'Expanded Subprocess': 'Aufgeklappter Teilprozess',
     'Listener is notified for all kinds of events':
-        'Ereignis wird für alle Arten von Ereignissen benachrichtigt',
+        'Listener wird bei allen Arten von Ereignissen benachrichtigt',
     'Must provide a standard event': 'Muss ein Standardereignis bereitstellen',
     'receive messages.': 'Nachrichten empfangen.',
     'Repetition Rule': 'Wiederholungsregel',
     'Required Rule': 'Erforderliche Regel',
     'Show Standard Event': 'Standardereignis anzeigen',
     'Standard Event': 'Standardereignis',
-    'Variable Listener': 'Variablen-Ereignis',
-    'Variable Listeners': 'Variablen-Ereignisse',
+    'Variable Listener': 'Variablen-Listener',
+    'Variable Listeners': 'Variablen-Listener',
     'Create new BPMN Diagram (Camunda Platform)':
         'Neues BPMN-Diagramm erstellen (Camunda Platform)',
     Copy: 'Kopieren',
