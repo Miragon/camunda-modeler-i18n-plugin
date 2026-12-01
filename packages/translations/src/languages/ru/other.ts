@@ -95,7 +95,7 @@ const translations: Record<string, string> = {
         'элементы потока должны быть дочерними элементами пулов',
     Empty: 'Пусто',
     'Literal Expression': 'Буквенное выражение',
-    'This maps to the decision definition key.': 'Это соответствует ключу решение.',
+    'This maps to the decision definition key.': 'Это соответствует ключу решения.',
     Output: 'Выход',
     Annotation: 'Аннотация',
 };

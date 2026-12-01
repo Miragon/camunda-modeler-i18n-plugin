@@ -1,77 +1,89 @@
 {
     "locales": {
         "de": {
-            "keys": 1039,
-            "untranslated": 41,
-            "translated": 998,
-            "coverage": 96.1
+            "keys": 1050,
+            "untranslated": 0,
+            "identical": 41,
+            "translated": 1050,
+            "coverage": 100
         },
         "en": {
-            "keys": 1039,
+            "keys": 1050,
             "untranslated": 0,
-            "translated": 1039,
+            "identical": 0,
+            "translated": 1050,
             "coverage": 100,
             "reference": true
         },
         "es": {
-            "keys": 1039,
-            "untranslated": 36,
-            "translated": 1003,
-            "coverage": 96.5
+            "keys": 1050,
+            "untranslated": 0,
+            "identical": 36,
+            "translated": 1050,
+            "coverage": 100
         },
         "fr": {
-            "keys": 1039,
-            "untranslated": 65,
-            "translated": 974,
-            "coverage": 93.7
+            "keys": 1050,
+            "untranslated": 0,
+            "identical": 65,
+            "translated": 1050,
+            "coverage": 100
         },
         "it": {
-            "keys": 1039,
-            "untranslated": 37,
-            "translated": 1002,
-            "coverage": 96.4
+            "keys": 1050,
+            "untranslated": 0,
+            "identical": 37,
+            "translated": 1050,
+            "coverage": 100
         },
         "ja": {
-            "keys": 1039,
-            "untranslated": 23,
-            "translated": 1016,
-            "coverage": 97.8
+            "keys": 1050,
+            "untranslated": 0,
+            "identical": 23,
+            "translated": 1050,
+            "coverage": 100
         },
         "ko": {
-            "keys": 1039,
-            "untranslated": 27,
-            "translated": 1012,
-            "coverage": 97.4
+            "keys": 1050,
+            "untranslated": 0,
+            "identical": 27,
+            "translated": 1050,
+            "coverage": 100
         },
         "nl-nl": {
-            "keys": 1039,
-            "untranslated": 152,
-            "translated": 887,
-            "coverage": 85.4
+            "keys": 1050,
+            "untranslated": 0,
+            "identical": 111,
+            "translated": 1050,
+            "coverage": 100
         },
         "pt-br": {
-            "keys": 1039,
-            "untranslated": 39,
-            "translated": 1000,
-            "coverage": 96.2
+            "keys": 1050,
+            "untranslated": 0,
+            "identical": 39,
+            "translated": 1050,
+            "coverage": 100
         },
         "ru": {
-            "keys": 1039,
-            "untranslated": 32,
-            "translated": 1007,
-            "coverage": 96.9
+            "keys": 1050,
+            "untranslated": 0,
+            "identical": 32,
+            "translated": 1050,
+            "coverage": 100
         },
         "zh-Hans": {
-            "keys": 1039,
-            "untranslated": 27,
-            "translated": 1012,
-            "coverage": 97.4
+            "keys": 1050,
+            "untranslated": 0,
+            "identical": 27,
+            "translated": 1050,
+            "coverage": 100
         },
         "zh-Hant": {
-            "keys": 1039,
-            "untranslated": 27,
-            "translated": 1012,
-            "coverage": 97.4
+            "keys": 1050,
+            "untranslated": 0,
+            "identical": 27,
+            "translated": 1050,
+            "coverage": 100
         }
     }
 }

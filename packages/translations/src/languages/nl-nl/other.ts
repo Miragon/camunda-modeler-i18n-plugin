@@ -72,9 +72,8 @@ const translations: Record<string, string> = {
     Templates: 'Templates',
     'The template applied was not found. Therefore, its properties cannot be shown. Unlink to access the data.':
         'De toegepaste template is niet gevonden. Daardoor kunnen de eigenschappen niet worden weergegeven. Ontkoppel om bij de gegevens te komen.',
-    'This maps to the process definition key.':
-        'Dit wordt vertaald naar de process definition key.',
-    Key: 'Key',
+    'This maps to the process definition key.': 'Dit komt overeen met de process definition key.',
+    Key: 'Sleutel',
     'End Event': 'End-Event',
     ID: 'ID',
     'Start Event': 'Start-Event',
@@ -83,10 +82,10 @@ const translations: Record<string, string> = {
     'Close minimap': 'Sluit minimap',
     'Inclusive Gateway': 'Inclusive-Gateway',
     'Receive Task': 'Receive-Task',
-    Transition: 'Transition',
+    Transition: 'Transitie',
     Unique: 'Uniek',
     Unlink: 'Ontkoppel',
-    Update: 'Update',
+    Update: 'Bijwerken',
     'Update available': 'Update beschikbaar',
     'User Task': 'User-Task',
     'Business Rule Task': 'Business-Rule-Task',
@@ -98,9 +97,8 @@ const translations: Record<string, string> = {
         'flow elements moeten binnen pools/participants worden opgenomen',
     Empty: 'Leeg',
     'Literal Expression': 'Literal-Expression',
-    'This maps to the decision definition key.':
-        'Dit wordt vertaald naar de decision definition key.',
+    'This maps to the decision definition key.': 'Dit komt overeen met de decision definition key.',
     Output: 'Output',
-    Annotation: 'Annotation',
+    Annotation: 'Annotatie',
 };
 export default translations;

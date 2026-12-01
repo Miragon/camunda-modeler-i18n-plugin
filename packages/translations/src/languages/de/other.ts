@@ -62,7 +62,7 @@ const translations: Record<string, string> = {
     'Not found': 'Nicht gefunden',
     'Open minimap': 'Minikarte öffnen',
     'Output order': 'Ausgabereihenfolge',
-    Output: 'Ausgang',
+    Output: 'Ausgabe',
     PMML: 'PMML',
     Priority: 'Priorität',
     'Process variable assignment': 'Prozessvariablenzuweisung',

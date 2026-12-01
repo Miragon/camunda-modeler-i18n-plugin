@@ -31,4 +31,12 @@ describe('translation drift', () => {
     it('does not lose translation coverage', () => {
         expect(result.regressions).toEqual([]);
     });
+
+    it('records only values that are still identical by design', () => {
+        expect(
+            result.staleIdenticalByDesign,
+            'These entries in test/fixtures/identical-by-design.json no longer match the ' +
+                'dictionaries (translated since, or the key is gone). Remove them.',
+        ).toEqual([]);
+    });
 });

@@ -2,7 +2,9 @@
  * Compares our dictionaries against the Modeler's UI strings.
  *
  * Three buckets by severity: `missing` fails, `untranslated` is a ratchet
- * against a recorded baseline, `unknown` is informational. Key parity and
+ * against a recorded baseline, `unknown` is informational. Values recorded as
+ * identical by design are not counted as untranslated, and a recorded entry that
+ * no longer matches the data fails, so the allowlist cannot drift. Key parity and
  * `{placeholder}` preservation are invariants of the library itself and are
  * guarded by its own test suite.
  */
@@ -11,6 +13,7 @@ import { dictionaries } from '@miragon/bpmn-modeler-i18n';
 
 import { BASELINE_FILE, IGNORE_FILE, RUNTIME_KEYS_FILE } from './paths.mjs';
 import UpstreamKeyCollector from './UpstreamKeyCollector.mjs';
+import IdenticalByDesign from './IdenticalByDesign.mjs';
 import { readJson } from './utils/readJson.mjs';
 
 const REFERENCE_LOCALE = 'en';
@@ -43,8 +46,13 @@ export default class TranslationDrift {
             .filter((key) => !upstream.has(key) && !allowlisted.has(key))
             .sort();
 
-        const locales = this.#coverageByLocale();
+        const identicalByDesign = IdenticalByDesign.load();
+        const locales = this.#coverageByLocale(identicalByDesign);
         const regressions = this.#regressionsAgainstBaseline(locales);
+        const staleIdenticalByDesign = identicalByDesign.staleEntries(
+            dictionaries,
+            REFERENCE_LOCALE,
+        );
 
         return {
             reference: REFERENCE_LOCALE,
@@ -55,12 +63,13 @@ export default class TranslationDrift {
             missing,
             unknown,
             regressions,
+            staleIdenticalByDesign,
             locales,
-            blocking: missing.length + regressions.length,
+            blocking: missing.length + regressions.length + staleIdenticalByDesign.length,
         };
     }
 
-    #coverageByLocale() {
+    #coverageByLocale(identicalByDesign) {
         const report = {};
 
         for (const locale of Object.keys(dictionaries).sort()) {
@@ -69,13 +78,18 @@ export default class TranslationDrift {
 
             // English is the identity mapping, so counting it as untranslated is
             // meaningless.
-            const untranslated = isReference
-                ? 0
-                : entries.filter(([key, value]) => key === value).length;
+            const identicalKeys = isReference
+                ? []
+                : entries.filter(([key, value]) => key === value).map(([key]) => key);
+            const identical = identicalKeys.filter((key) =>
+                identicalByDesign.allows(locale, key),
+            ).length;
+            const untranslated = identicalKeys.length - identical;
 
             report[locale] = {
                 keys: entries.length,
                 untranslated,
+                identical,
                 translated: entries.length - untranslated,
                 coverage: +((100 * (entries.length - untranslated)) / entries.length).toFixed(1),
                 reference: isReference || undefined,
