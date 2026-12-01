@@ -100,7 +100,7 @@ const translations: Record<string, string> = {
     'Sub Process (collapsed)': 'Sub-Process (ingeklapt)',
     'Event based Gateway': 'Event-based-Gateway',
     'Sub Process (expanded)': 'Sub-Process (uitgeklapt)',
-    'This maps to the task definition key.': 'Dit wordt vertaald naar de task definition key.',
+    'This maps to the task definition key.': 'Dit komt overeen met de task definition key.',
     'Collapsed Pool': 'Ingeklapte Pool',
     'Expanded Pool': 'Uitgeklapte Pool',
     'The follow up date as an EL expression (e.g. ${someDate}) or an ISO date (e.g. 2015-06-26T09:54:00).':

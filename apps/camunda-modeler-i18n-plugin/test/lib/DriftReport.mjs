@@ -21,12 +21,13 @@ export default class DriftReport {
             lines.push(`  not installed, skipped   : ${result.skippedPackages.join(', ')}`);
         }
 
-        lines.push('', '  locale    keys  translated  coverage');
+        lines.push('', '  locale    keys  translated  identical  untranslated  coverage');
 
         for (const [name, s] of Object.entries(result.locales)) {
             lines.push(
                 `  ${name.padEnd(9)} ${String(s.keys).padStart(4)}  ${String(s.translated).padStart(10)}  ` +
-                    `${`${s.coverage}%`.padStart(6)}`,
+                    `${String(s.identical ?? 0).padStart(9)}  ${String(s.untranslated).padStart(12)}  ` +
+                    `${`${s.coverage}%`.padStart(8)}`,
             );
         }
 
@@ -43,6 +44,17 @@ export default class DriftReport {
         if (result.regressions.length) {
             lines.push('', `  RATCHET — coverage went backwards (${result.regressions.length}):`);
             result.regressions.forEach((r) => lines.push(`    ${r}`));
+        }
+
+        if (result.staleIdenticalByDesign.length) {
+            lines.push(
+                '',
+                `  STALE — identical-by-design entries that no longer match (${result.staleIdenticalByDesign.length}):`,
+                '    Remove them from test/fixtures/identical-by-design.json.',
+            );
+            result.staleIdenticalByDesign.forEach(({ locale, key }) =>
+                lines.push(`    ${locale.padEnd(9)} ${JSON.stringify(key)}`),
+            );
         }
 
         if (result.unknown.length) {
@@ -75,7 +87,7 @@ export default class DriftReport {
             .map(([name, s]) => {
                 const mark = s.untranslated === 0 ? '🟢' : s.coverage >= 95 ? '🟡' : '🔴';
 
-                return `| ${name} | ${mark} | ${s.coverage}% | ${s.translated} | ${s.untranslated} |`;
+                return `| ${name} | ${mark} | ${s.coverage}% | ${s.translated} | ${s.identical ?? 0} | ${s.untranslated} |`;
             });
 
         return [
@@ -86,11 +98,14 @@ export default class DriftReport {
             `Reference locale \`${result.reference}\` defines ${result.ourKeys} keys.`,
             `${result.upstreamKeys} strings were discovered upstream.`,
             '',
-            '"Untranslated" counts values still identical to the English key. A few are',
-            'legitimately identical across languages, so 100% is not always reachable.',
+            '"Untranslated" counts values still identical to the English key. Values that are',
+            'identical on purpose (words spelled the same in both languages, product names,',
+            'technical identifiers, format strings) are recorded per locale in',
+            '`test/fixtures/identical-by-design.json`; they appear under "identical", count as',
+            'translated, and are not untranslated.',
             '',
-            '| locale | | coverage | translated | untranslated |',
-            '| --- | --- | --- | --- | --- |',
+            '| locale | | coverage | translated | identical | untranslated |',
+            '| --- | --- | --- | --- | --- | --- |',
             ...rows,
             '',
         ].join('\n');

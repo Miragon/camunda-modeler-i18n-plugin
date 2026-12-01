@@ -166,7 +166,7 @@ const translations: Record<string, string> = {
     'Parallel gateway': 'Parallel-Gateway (AND)',
     'Parallel multi-instance': 'Parallelle multi-instance',
     'Participant multiplicity': 'Participant-multipliciteit',
-    Participants: 'Participants',
+    Participants: 'Participanten',
     'Preconfigured elements': 'Vooraf geconfigureerde elementen',
     'Publishes a message to a receiver': 'Publiceert een message naar een ontvanger',
     'Raises an escalation to a higher scope': 'Stuurt een escalation naar een hogere scope',

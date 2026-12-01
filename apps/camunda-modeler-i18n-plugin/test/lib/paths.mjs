@@ -8,6 +8,7 @@ const FIXTURES = path.join(PLUGIN_ROOT, 'test', 'fixtures');
 export const IGNORE_FILE = path.join(FIXTURES, 'upstream-ignore.json');
 export const RUNTIME_KEYS_FILE = path.join(FIXTURES, 'known-runtime-keys.json');
 export const BASELINE_FILE = path.join(FIXTURES, 'translation-baseline.json');
+export const IDENTICAL_BY_DESIGN_FILE = path.join(FIXTURES, 'identical-by-design.json');
 
 export const PUBLISHED_FIXTURE = path.join(FIXTURES, 'upstream', 'bpmn-js.translations.json');
 export const HARVESTED_FIXTURE = path.join(FIXTURES, 'upstream', 'harvested.json');
