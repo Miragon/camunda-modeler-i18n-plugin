@@ -1,5 +1,19 @@
 # Changelog
 
+## [3.1.2](https://github.com/Miragon/camunda-modeler-i18n-plugin/compare/plugin-v3.1.1...plugin-v3.1.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* **translations:** write zh-Hant in Traditional Chinese and translate missing dmn-js texts ([#178](https://github.com/Miragon/camunda-modeler-i18n-plugin/issues/178)) ([cd03b8b](https://github.com/Miragon/camunda-modeler-i18n-plugin/commit/cd03b8ba85633808be6a9fa82f6967184ff133c0))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @miragon/bpmn-modeler-i18n bumped from 0.2.1 to 0.2.2
+
 ## [3.1.1](https://github.com/Miragon/camunda-modeler-i18n-plugin/compare/plugin-v3.1.0...plugin-v3.1.1) (2026-12-01)
 
 
