@@ -122,6 +122,23 @@ const translations: Record<string, string> = {
     No: '否',
     'No overlap is possible and all rules are disjoint. Only a single rule can be matched':
         '不允许重叠，所有规则互斥。只能匹配一条规则',
+    'Rules may overlap. The first matching rule will be chosen':
+        '规则可以重叠。将选择第一条匹配的规则',
+    'Rules may overlap. The one with the highest priority will be chosen':
+        '规则可以重叠。将选择优先级最高的规则',
+    'Rules may overlap. Their output have to match': '规则可以重叠。它们的输出必须一致',
+    'Collects the values of all matching rules': '收集所有匹配规则的值',
+    'Collects the values of all matching rules and sums up to a single value':
+        '收集所有匹配规则的值并求和得到单个值',
+    'Collects the values of all matching rules and uses the lowest value':
+        '收集所有匹配规则的值并取最小值',
+    'Collects the values of all matching rules and uses the highest value':
+        '收集所有匹配规则的值并取最大值',
+    'Collects the values of all matching rules and counts the number of them':
+        '收集所有匹配规则的值并统计其数量',
+    'Collects the values of all matching rules in rule order': '按规则顺序收集所有匹配规则的值',
+    'Collects the values of all matching rules in decreasing output priority order':
+        '按输出优先级降序收集所有匹配规则的值',
     'No values': '没有值',
     number: '数字',
     'Open decision table': '打开决策表',

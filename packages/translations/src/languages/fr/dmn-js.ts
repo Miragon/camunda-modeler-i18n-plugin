@@ -125,6 +125,26 @@ const translations: Record<string, string> = {
     No: 'Non',
     'No overlap is possible and all rules are disjoint. Only a single rule can be matched':
         "Aucun chevauchement n'est possible et toutes les règles sont disjointes. Une seule règle peut correspondre",
+    'Rules may overlap. The first matching rule will be chosen':
+        'Les règles peuvent se chevaucher. La première règle correspondante sera choisie',
+    'Rules may overlap. The one with the highest priority will be chosen':
+        'Les règles peuvent se chevaucher. Celle ayant la priorité la plus élevée sera choisie',
+    'Rules may overlap. Their output have to match':
+        'Les règles peuvent se chevaucher. Leurs sorties doivent être identiques',
+    'Collects the values of all matching rules':
+        'Collecte les valeurs de toutes les règles correspondantes',
+    'Collects the values of all matching rules and sums up to a single value':
+        'Collecte les valeurs de toutes les règles correspondantes et les additionne en une seule valeur',
+    'Collects the values of all matching rules and uses the lowest value':
+        'Collecte les valeurs de toutes les règles correspondantes et utilise la valeur la plus basse',
+    'Collects the values of all matching rules and uses the highest value':
+        'Collecte les valeurs de toutes les règles correspondantes et utilise la valeur la plus élevée',
+    'Collects the values of all matching rules and counts the number of them':
+        'Collecte les valeurs de toutes les règles correspondantes et compte leur nombre',
+    'Collects the values of all matching rules in rule order':
+        "Collecte les valeurs de toutes les règles correspondantes dans l'ordre des règles",
+    'Collects the values of all matching rules in decreasing output priority order':
+        'Collecte les valeurs de toutes les règles correspondantes par ordre décroissant de priorité des sorties',
     'No values': 'Aucune valeur',
     number: 'nombre',
     'Open decision table': 'Ouvrir la table de décision',
