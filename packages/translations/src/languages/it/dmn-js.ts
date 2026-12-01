@@ -123,6 +123,26 @@ const translations: Record<string, string> = {
     name: 'Nome',
     'No overlap is possible and all rules are disjoint. Only a single rule can be matched':
         'Nessuna sovrapposizione è possibile e tutte le regole sono disgiunte. Può essere soddisfatta una sola regola',
+    'Rules may overlap. The first matching rule will be chosen':
+        'Le regole possono sovrapporsi. Verrà scelta la prima regola soddisfatta',
+    'Rules may overlap. The one with the highest priority will be chosen':
+        'Le regole possono sovrapporsi. Verrà scelta quella con la priorità più alta',
+    'Rules may overlap. Their output have to match':
+        'Le regole possono sovrapporsi. I loro output devono corrispondere',
+    'Collects the values of all matching rules':
+        'Raccoglie i valori di tutte le regole soddisfatte',
+    'Collects the values of all matching rules and sums up to a single value':
+        'Raccoglie i valori di tutte le regole soddisfatte e li somma in un unico valore',
+    'Collects the values of all matching rules and uses the lowest value':
+        'Raccoglie i valori di tutte le regole soddisfatte e usa il valore minimo',
+    'Collects the values of all matching rules and uses the highest value':
+        'Raccoglie i valori di tutte le regole soddisfatte e usa il valore massimo',
+    'Collects the values of all matching rules and counts the number of them':
+        'Raccoglie i valori di tutte le regole soddisfatte e ne conta il numero',
+    'Collects the values of all matching rules in rule order':
+        "Raccoglie i valori di tutte le regole soddisfatte nell'ordine delle regole",
+    'Collects the values of all matching rules in decreasing output priority order':
+        "Raccoglie i valori di tutte le regole soddisfatte in ordine decrescente di priorità dell'output",
     'No values': 'Nessun valore',
     No: 'No',
     number: 'Numero',

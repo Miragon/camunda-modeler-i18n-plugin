@@ -122,6 +122,25 @@ const translations: Record<string, string> = {
     name: '이름',
     'No overlap is possible and all rules are disjoint. Only a single rule can be matched':
         '중복이 불가능하며 모든 규칙이 서로 배타적입니다. 단 하나의 규칙만 일치할 수 있습니다',
+    'Rules may overlap. The first matching rule will be chosen':
+        '규칙이 중복될 수 있습니다. 처음 일치하는 규칙이 선택됩니다',
+    'Rules may overlap. The one with the highest priority will be chosen':
+        '규칙이 중복될 수 있습니다. 우선순위가 가장 높은 규칙이 선택됩니다',
+    'Rules may overlap. Their output have to match':
+        '규칙이 중복될 수 있습니다. 일치하는 규칙의 출력은 모두 같아야 합니다',
+    'Collects the values of all matching rules': '일치하는 모든 규칙의 값을 수집합니다',
+    'Collects the values of all matching rules and sums up to a single value':
+        '일치하는 모든 규칙의 값을 수집하여 하나의 값으로 합산합니다',
+    'Collects the values of all matching rules and uses the lowest value':
+        '일치하는 모든 규칙의 값을 수집하여 가장 작은 값을 사용합니다',
+    'Collects the values of all matching rules and uses the highest value':
+        '일치하는 모든 규칙의 값을 수집하여 가장 큰 값을 사용합니다',
+    'Collects the values of all matching rules and counts the number of them':
+        '일치하는 모든 규칙의 값을 수집하여 그 개수를 셉니다',
+    'Collects the values of all matching rules in rule order':
+        '일치하는 모든 규칙의 값을 규칙 순서대로 수집합니다',
+    'Collects the values of all matching rules in decreasing output priority order':
+        '일치하는 모든 규칙의 값을 출력 우선순위 내림차순으로 수집합니다',
     'No values': '값 없음',
     No: '아니오',
     number: '숫자',

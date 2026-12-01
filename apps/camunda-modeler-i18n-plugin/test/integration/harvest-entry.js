@@ -78,9 +78,35 @@ function drainBpmn(modeler) {
     guard('linting', () => injector.get('linting', false)?.lint?.());
 }
 
-function drainDmn(modeler) {
+/** Each hit policy shows its own explanation as the hit-policy tooltip. */
+const HIT_POLICIES = [
+    ['UNIQUE'],
+    ['FIRST'],
+    ['PRIORITY'],
+    ['ANY'],
+    ['COLLECT'],
+    ['COLLECT', 'SUM'],
+    ['COLLECT', 'MIN'],
+    ['COLLECT', 'MAX'],
+    ['COLLECT', 'COUNT'],
+    ['RULE ORDER'],
+    ['OUTPUT ORDER'],
+];
+
+async function drainDmn(modeler) {
     for (const view of modeler.getViews()) {
-        guard(`dmnView:${view.type}`, () => modeler.open(view));
+        const opened = guard(`dmnView:${view.type}`, () => modeler.open(view));
+
+        if (view.type !== 'decisionTable') continue;
+
+        await opened?.catch((error) => failures.push(`dmnView:${view.type}: ${error.message}`));
+        const modeling = modeler.getActiveViewer().get('modeling');
+
+        for (const [hitPolicy, aggregation] of HIT_POLICIES) {
+            guard(`hitPolicy:${hitPolicy}${aggregation ? ` ${aggregation}` : ''}`, () =>
+                modeling.editHitPolicy(hitPolicy, aggregation),
+            );
+        }
     }
 }
 
@@ -101,7 +127,7 @@ async function harvest() {
     });
 
     await dmn.importXML(DECISION);
-    drainDmn(dmn);
+    await drainDmn(dmn);
 
     return { keys: [...recorded].sort(), failures };
 }

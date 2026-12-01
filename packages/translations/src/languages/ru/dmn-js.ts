@@ -124,6 +124,25 @@ const translations: Record<string, string> = {
     No: 'Нет',
     'No overlap is possible and all rules are disjoint. Only a single rule can be matched':
         'Пересечение невозможно, все правила непересекающиеся. Может совпасть только одно правило',
+    'Rules may overlap. The first matching rule will be chosen':
+        'Правила могут пересекаться. Будет выбрано первое совпавшее правило',
+    'Rules may overlap. The one with the highest priority will be chosen':
+        'Правила могут пересекаться. Будет выбрано правило с наивысшим приоритетом',
+    'Rules may overlap. Their output have to match':
+        'Правила могут пересекаться. Их выходные значения должны совпадать',
+    'Collects the values of all matching rules': 'Собирает значения всех совпавших правил',
+    'Collects the values of all matching rules and sums up to a single value':
+        'Собирает значения всех совпавших правил и суммирует их в одно значение',
+    'Collects the values of all matching rules and uses the lowest value':
+        'Собирает значения всех совпавших правил и использует наименьшее значение',
+    'Collects the values of all matching rules and uses the highest value':
+        'Собирает значения всех совпавших правил и использует наибольшее значение',
+    'Collects the values of all matching rules and counts the number of them':
+        'Собирает значения всех совпавших правил и подсчитывает их количество',
+    'Collects the values of all matching rules in rule order':
+        'Собирает значения всех совпавших правил в порядке следования правил',
+    'Collects the values of all matching rules in decreasing output priority order':
+        'Собирает значения всех совпавших правил в порядке убывания приоритета выходных значений',
     'No values': 'Нет значений',
     number: 'число',
     'Open decision table': 'Открыть таблицу решений',

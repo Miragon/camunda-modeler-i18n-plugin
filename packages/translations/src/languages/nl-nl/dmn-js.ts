@@ -124,6 +124,26 @@ const translations: Record<string, string> = {
     No: 'Nee',
     'No overlap is possible and all rules are disjoint. Only a single rule can be matched':
         'Overlap is niet mogelijk en alle regels zijn disjunct. Er kan slechts één regel overeenkomen',
+    'Rules may overlap. The first matching rule will be chosen':
+        'Regels kunnen overlappen. De eerste overeenkomende regel wordt gekozen',
+    'Rules may overlap. The one with the highest priority will be chosen':
+        'Regels kunnen overlappen. De regel met de hoogste prioriteit wordt gekozen',
+    'Rules may overlap. Their output have to match':
+        'Regels kunnen overlappen. Hun outputs moeten overeenkomen',
+    'Collects the values of all matching rules':
+        'Verzamelt de waarden van alle overeenkomende regels',
+    'Collects the values of all matching rules and sums up to a single value':
+        'Verzamelt de waarden van alle overeenkomende regels en telt ze op tot één waarde',
+    'Collects the values of all matching rules and uses the lowest value':
+        'Verzamelt de waarden van alle overeenkomende regels en gebruikt de laagste waarde',
+    'Collects the values of all matching rules and uses the highest value':
+        'Verzamelt de waarden van alle overeenkomende regels en gebruikt de hoogste waarde',
+    'Collects the values of all matching rules and counts the number of them':
+        'Verzamelt de waarden van alle overeenkomende regels en telt het aantal',
+    'Collects the values of all matching rules in rule order':
+        'Verzamelt de waarden van alle overeenkomende regels in regelvolgorde',
+    'Collects the values of all matching rules in decreasing output priority order':
+        'Verzamelt de waarden van alle overeenkomende regels in aflopende volgorde van outputprioriteit',
     'No values': 'Geen waarden',
     number: 'getal',
     'Open decision table': 'Decision table openen',

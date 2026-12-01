@@ -122,6 +122,25 @@ const translations: Record<string, string> = {
     name: 'Name',
     'No overlap is possible and all rules are disjoint. Only a single rule can be matched':
         'Keine Überschneidung möglich, alle Regeln sind disjunkt. Es kann nur eine einzige Regel zutreffen',
+    'Rules may overlap. The first matching rule will be chosen':
+        'Regeln können sich überschneiden. Die erste zutreffende Regel wird gewählt',
+    'Rules may overlap. The one with the highest priority will be chosen':
+        'Regeln können sich überschneiden. Die Regel mit der höchsten Priorität wird gewählt',
+    'Rules may overlap. Their output have to match':
+        'Regeln können sich überschneiden. Deren Ausgaben müssen übereinstimmen',
+    'Collects the values of all matching rules': 'Sammelt die Werte aller zutreffenden Regeln',
+    'Collects the values of all matching rules and sums up to a single value':
+        'Sammelt die Werte aller zutreffenden Regeln und summiert sie zu einem einzigen Wert',
+    'Collects the values of all matching rules and uses the lowest value':
+        'Sammelt die Werte aller zutreffenden Regeln und verwendet den niedrigsten Wert',
+    'Collects the values of all matching rules and uses the highest value':
+        'Sammelt die Werte aller zutreffenden Regeln und verwendet den höchsten Wert',
+    'Collects the values of all matching rules and counts the number of them':
+        'Sammelt die Werte aller zutreffenden Regeln und zählt sie',
+    'Collects the values of all matching rules in rule order':
+        'Sammelt die Werte aller zutreffenden Regeln in der Reihenfolge der Regeln',
+    'Collects the values of all matching rules in decreasing output priority order':
+        'Sammelt die Werte aller zutreffenden Regeln in absteigender Reihenfolge der Ausgabepriorität',
     'No values': 'Keine Werte',
     No: 'Nein',
     number: 'Zahl',

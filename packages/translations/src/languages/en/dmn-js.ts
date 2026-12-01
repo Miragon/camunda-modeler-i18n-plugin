@@ -123,6 +123,25 @@ const translations: Record<string, string> = {
     name: 'name',
     'No overlap is possible and all rules are disjoint. Only a single rule can be matched':
         'No overlap is possible and all rules are disjoint. Only a single rule can be matched',
+    'Rules may overlap. The first matching rule will be chosen':
+        'Rules may overlap. The first matching rule will be chosen',
+    'Rules may overlap. The one with the highest priority will be chosen':
+        'Rules may overlap. The one with the highest priority will be chosen',
+    'Rules may overlap. Their output have to match':
+        'Rules may overlap. Their output have to match',
+    'Collects the values of all matching rules': 'Collects the values of all matching rules',
+    'Collects the values of all matching rules and sums up to a single value':
+        'Collects the values of all matching rules and sums up to a single value',
+    'Collects the values of all matching rules and uses the lowest value':
+        'Collects the values of all matching rules and uses the lowest value',
+    'Collects the values of all matching rules and uses the highest value':
+        'Collects the values of all matching rules and uses the highest value',
+    'Collects the values of all matching rules and counts the number of them':
+        'Collects the values of all matching rules and counts the number of them',
+    'Collects the values of all matching rules in rule order':
+        'Collects the values of all matching rules in rule order',
+    'Collects the values of all matching rules in decreasing output priority order':
+        'Collects the values of all matching rules in decreasing output priority order',
     'No values': 'No values',
     No: 'No',
     number: 'number',
