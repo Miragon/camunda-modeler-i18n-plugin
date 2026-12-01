@@ -115,7 +115,7 @@ const translations: Record<string, string> = {
     'Event sub-process': 'イベントサブプロセス',
     'Event-based gateway': 'イベントベースの排他ゲートウェイ',
     Events: 'イベント',
-    'Exclusive gateway': 'データベースの排他ゲートウェイ (XOR)',
+    'Exclusive gateway': 'データに基づく排他ゲートウェイ (XOR)',
     'Expanded pool/participant': '展開されたプール/参加者',
     'Fires on a timer while the activity continues':
         'アクティビティを継続したままタイマーで発火します',

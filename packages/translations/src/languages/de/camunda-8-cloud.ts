@@ -245,7 +245,7 @@ const translations: Record<string, string> = {
     'Global message reference': 'Globale Nachrichtenreferenz',
     'Global signal reference': 'Globale Signalreferenz',
     Headers: 'Kopfzeilen',
-    'History cleanup': 'Verlauf löschen',
+    'History cleanup': 'History-Bereinigung',
     'How to configure a timer': 'Wie man einen Timer konfiguriert',
     'ID must be a valid QName.': 'ID muss ein gültiger QName sein.',
     'Id must be a valid QName.': 'ID muss ein gültiger QName sein',

@@ -131,7 +131,7 @@ const translations: Record<string, string> = {
     'Conditional Event': '条件イベント',
     'Customer Status': '顧客ステータス',
     'Data Object': 'データオブジェクト',
-    'Data-based Exclusive Gateway': 'データベースの排他ゲートウェイ (XOR)',
+    'Data-based Exclusive Gateway': 'データに基づく排他ゲートウェイ (XOR)',
     'Definition name is used': '定義名が使用されています',
     'Error Event': 'エラーイベント',
     'Event is ignored due to entry criteria': 'エントリ条件によりイベントは無視されます',

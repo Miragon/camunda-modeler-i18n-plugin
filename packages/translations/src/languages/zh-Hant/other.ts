@@ -3,7 +3,7 @@
  */
 const translations: Record<string, string> = {
     'A JSON object — each key represents a variable produced by this element.':
-        '一個 JSON 對象——每個鍵代表该元素產生的一個變數。',
+        '一個 JSON 對象——每個鍵代表該元素產生的一個變數。',
     'Align elements bottom': '底端對齊元素',
     'Align elements center': '水平居中對齊元素',
     'Align elements left': '左對齊元素',
@@ -20,10 +20,10 @@ const translations: Record<string, string> = {
     Collect: '收集',
     collectEntries: 'collectEntries',
     'Create element': '建立元素',
-    'Custom properties': '自定义屬性',
+    'Custom properties': '自定義屬性',
     'Decision name: ': '決策名稱： ',
     'Decision table': '決策表',
-    Definition: '定义',
+    Definition: '定義',
     Deprecated: '已棄用',
     Description: '描述',
     'Empty pool/participant': '空池/參與者',
@@ -85,7 +85,7 @@ const translations: Record<string, string> = {
     'Update available': '有可用更新',
     'User Task': '人工任務',
     'Business Rule Task': '業務規則任務',
-    'Script Task': '脚本任務',
+    'Script Task': '腳本任務',
     'Call Activity': '調用活動',
     'Sub Process': '子流程',
     Task: '任務',
