@@ -12,7 +12,7 @@ Framework-agnostic and consumed by the [Camunda Modeler i18n plugin](../../apps/
 and the Miragon BPMN Modeler, but usable in any bpmn-js / dmn-js host.
 
 Part of the [camunda-modeler-i18n-plugin](https://github.com/Miragon/camunda-modeler-i18n-plugin)
-monorepo. Built by Miragon GmbH. Licensed MIT.
+monorepo. Licensed MIT.
 
 ![A bpmn-js modeler UI translated to German](https://raw.githubusercontent.com/Miragon/camunda-modeler-i18n-plugin/develop/apps/camunda-modeler-i18n-plugin/img/screenshot.png)
 
@@ -122,6 +122,12 @@ rather than blanking the UI.
 Translations are machine-assisted and use the German (`de`) translation as the
 authoritative base. Native-speaker corrections are very welcome — open a PR or an
 issue against the monorepo.
+
+## Credits
+
+Built and maintained by [Miragon](https://miragon.io/), a consultancy for process automation and software architecture. It builds on [bpmn-js](https://github.com/bpmn-io/bpmn-js) and [dmn-js](https://github.com/bpmn-io/dmn-js) by [bpmn.io](https://bpmn.io/).
+
+Looking for more? See [our other tools](https://miragon.io/tools/), or learn BPMN and DMN with your own processes in our [BPMN training](https://miragon.io/trainings/bpmn-training/) (in German).
 
 ## License
 

@@ -97,6 +97,12 @@ We are here to help you, especially if you are considering introducing camunda-m
 
 For inquiries and professional support, please contact us at: [info@miragon.io](mailto:info@miragon.io)
 
+## Credits
+
+Built and maintained by [Miragon](https://miragon.io/), a consultancy for process automation and software architecture. It builds on the [Camunda Modeler](https://github.com/camunda/camunda-modeler) by [Camunda](https://camunda.com/).
+
+Looking for more? See [our other tools](https://miragon.io/tools/), or learn BPMN and DMN with your own processes in our [BPMN training](https://miragon.io/trainings/bpmn-training/) (in German).
+
 ## License
 
 MIT — Copyright (c) 2026 Miragon GmbH.

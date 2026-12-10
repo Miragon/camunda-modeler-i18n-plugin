@@ -8,7 +8,7 @@
 
 **Model BPMN and DMN in the Camunda Modeler in your own language.**
 
-A plugin by Miragon for the Camunda Modeler desktop app that adds a language dropdown to the toolbar and translates the editors into 11 languages besides English.
+A plugin for the Camunda Modeler desktop app that adds a language dropdown to the toolbar and translates the editors into 11 languages besides English.
 
 ## Why
 
@@ -74,6 +74,12 @@ To install for everyone on a machine, see Camunda's [search paths](https://docs.
 ## Contributing
 
 We do not accept outside pull requests right now; suggest translation fixes in an issue instead. How to build and test the plugin is in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Credits
+
+Built and maintained by [Miragon](https://miragon.io/), a consultancy for process automation and software architecture. It builds on the [Camunda Modeler](https://github.com/camunda/camunda-modeler) by [Camunda](https://camunda.com/).
+
+Looking for more? See [our other tools](https://miragon.io/tools/), or learn BPMN and DMN with your own processes in our [BPMN training](https://miragon.io/trainings/bpmn-training/) (in German).
 
 ## License
 
