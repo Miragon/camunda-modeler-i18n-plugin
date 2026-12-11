@@ -123,6 +123,10 @@ Translations are machine-assisted and use the German (`de`) translation as the
 authoritative base. Native-speaker corrections are very welcome — open a PR or an
 issue against the monorepo.
 
+## Sponsor
+
+We keep @miragon/bpmn-modeler-i18n open source and maintain it between client projects. If your modeler speaks your users' language with it, we'd appreciate it if you give it a star on GitHub or [sponsor it](https://github.com/sponsors/Miragon).
+
 ## Credits
 
 Built and maintained by [Miragon](https://miragon.io/), a consultancy for process automation and software architecture. It builds on [bpmn-js](https://github.com/bpmn-io/bpmn-js) and [dmn-js](https://github.com/bpmn-io/dmn-js) by [bpmn.io](https://bpmn.io/).
