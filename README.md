@@ -75,6 +75,10 @@ To install for everyone on a machine, see Camunda's [search paths](https://docs.
 
 We do not accept outside pull requests right now; suggest translation fixes in an issue instead. How to build and test the plugin is in [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Sponsor
+
+We keep Camunda Modeler i18n Plugin open source and maintain it between client projects. If your team models in its own language with it, we'd appreciate it if you give it a star on GitHub or [sponsor it](https://github.com/sponsors/Miragon).
+
 ## Credits
 
 Built and maintained by [Miragon](https://miragon.io/), a consultancy for process automation and software architecture. It builds on the [Camunda Modeler](https://github.com/camunda/camunda-modeler) by [Camunda](https://camunda.com/).
