@@ -4,6 +4,7 @@
     "description": "Shared translations for the bpmn-js / dmn-js modeler UI: a didi translate module with runtime language switching and 12 bundled languages.",
     "author": "Miragon GmbH <info@miragon.io>",
     "license": "MIT",
+    "funding": "https://github.com/sponsors/Miragon",
     "type": "module",
     "keywords": [
         "bpmn",
