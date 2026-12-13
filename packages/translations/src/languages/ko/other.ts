@@ -99,6 +99,10 @@ const translations: Record<string, string> = {
     Unique: '고유',
     Unlink: '연결 해제',
     'Update available': '업데이트 사용 가능',
+    Migrate: '마이그레이션',
+    'Migration available': '마이그레이션 사용 가능',
+    'Migration to {templateName} is available.': '{templateName}(으)로 마이그레이션할 수 있습니다.',
+    'Review changes': '변경 사항 검토',
     Update: '업데이트',
     'User Task': '사용자 작업',
 };

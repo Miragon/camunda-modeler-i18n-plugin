@@ -100,6 +100,10 @@ const translations: Record<string, string> = {
     Unique: 'Unique',
     Unlink: 'Unlink',
     'Update available': 'Update available',
+    Migrate: 'Migrate',
+    'Migration available': 'Migration available',
+    'Migration to {templateName} is available.': 'Migration to {templateName} is available.',
+    'Review changes': 'Review changes',
     Update: 'Update',
     'User Task': 'User Task',
 };

@@ -100,6 +100,10 @@ const translations: Record<string, string> = {
     Unique: '一意',
     Unlink: 'リンク解除',
     'Update available': '更新が利用可能',
+    Migrate: '移行',
+    'Migration available': '移行が利用可能',
+    'Migration to {templateName} is available.': '{templateName} への移行が利用可能です。',
+    'Review changes': '変更を確認',
     Update: '更新',
     'User Task': 'ユーザータスク',
 };
