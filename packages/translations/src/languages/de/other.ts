@@ -104,6 +104,10 @@ const translations: Record<string, string> = {
     Unique: 'Eindeutig',
     Unlink: 'Verknüpfung aufheben',
     'Update available': 'Update verfügbar',
+    Migrate: 'Migrieren',
+    'Migration available': 'Migration verfügbar',
+    'Migration to {templateName} is available.': 'Migration zu {templateName} ist verfügbar.',
+    'Review changes': 'Änderungen prüfen',
     Update: 'Aktualisieren',
     'User Task': 'Benutzer-Aufgabe',
 };
