@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.3](https://github.com/Miragon/camunda-modeler-i18n-plugin/compare/bpmn-modeler-i18n-v0.2.2...bpmn-modeler-i18n-v0.2.3) (2026-12-17)
+
+
+### Bug Fixes
+
+* **translations:** keep placeholder interpolation linear for unclosed braces ([#197](https://github.com/Miragon/camunda-modeler-i18n-plugin/issues/197)) ([3dae9ce](https://github.com/Miragon/camunda-modeler-i18n-plugin/commit/3dae9ce0d12f7d00da9cee6c3375909b413209e7))
+* **translations:** translate the template migration strings from camunda-bpmn-js 5.40.0 ([#194](https://github.com/Miragon/camunda-modeler-i18n-plugin/issues/194)) ([c4c9b1e](https://github.com/Miragon/camunda-modeler-i18n-plugin/commit/c4c9b1e2ac0f28d520753d05cd6e2dfac707af90))
+
 ## [0.2.2](https://github.com/Miragon/camunda-modeler-i18n-plugin/compare/bpmn-modeler-i18n-v0.2.1...bpmn-modeler-i18n-v0.2.2) (2026-12-01)
 
 
