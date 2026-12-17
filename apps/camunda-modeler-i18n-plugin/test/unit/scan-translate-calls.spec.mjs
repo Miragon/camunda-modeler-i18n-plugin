@@ -41,6 +41,12 @@ describe('scanTranslateCalls', () => {
         expect(scanTranslateCalls(source).keys).toEqual(["Don't save", "It's here"]);
     });
 
+    it('decodes an escaped double quote and an escaped backslash in a single-quoted literal', () => {
+        const source = String.raw`translate('Say \"hi\"'); translate('C:\\temp')`;
+
+        expect(scanTranslateCalls(source).keys).toEqual(['Say "hi"', 'C:\\temp']);
+    });
+
     it('ignores method calls named translate on other objects', () => {
         const source = `canvas.translate(10, 20); element.translate('x');`;
 
