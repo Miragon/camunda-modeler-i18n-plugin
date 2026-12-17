@@ -11419,7 +11419,7 @@ class CustomTranslator {
   translate(template, replacements) {
     this.reportIfMissing(template);
     const translation = this.dictionary[template] || template;
-    return translation.replace(/{([^}]+)}/g, (_, key) => (replacements || {})[key] ?? `{${key}}`);
+    return translation.replace(/{([^{}]+)}/g, (_, key) => (replacements || {})[key] ?? `{${key}}`);
   }
   reportIfMissing(template) {
     const isMissing = this.locale !== 'en' && !this.dictionary[template];

@@ -4,9 +4,13 @@ export function unquoteJsLiteral(literal) {
         if (literal.startsWith('"')) {
             return JSON.parse(literal);
         }
-        return JSON.parse(
-            '"' + literal.slice(1, -1).replace(/\\'/g, "'").replace(/"/g, '\\"') + '"',
-        );
+        // Reads escape pairs as one token, so an escaped quote or backslash is never re-escaped.
+        const jsonBody = literal
+            .slice(1, -1)
+            .replace(/\\([\s\S])|"/g, (token, escaped) =>
+                escaped === undefined || escaped === '"' ? '\\"' : escaped === "'" ? "'" : token,
+            );
+        return JSON.parse('"' + jsonBody + '"');
     } catch {
         return null;
     }

@@ -38,6 +38,20 @@ describe('CustomTranslator', () => {
         expect(t.translate('value {a} and {b}', { a: '1' })).toBe('value 1 and {b}');
     });
 
+    it('reads the innermost braces as the placeholder', () => {
+        const t = new CustomTranslator();
+        expect(t.translate('{{a}', { a: '1' })).toBe('{1');
+    });
+
+    it('interpolates in linear time when a template opens many braces it never closes', () => {
+        const t = new CustomTranslator();
+        const template = '{'.repeat(50_000);
+
+        const started = performance.now();
+        expect(t.translate(template)).toBe(template);
+        expect(performance.now() - started).toBeLessThan(500);
+    });
+
     it('falls back to English for an unknown locale rather than throwing', () => {
         const t = new CustomTranslator();
         // @ts-expect-error deliberately passing an unsupported code

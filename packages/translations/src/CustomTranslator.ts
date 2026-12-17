@@ -42,7 +42,7 @@ export class CustomTranslator {
         const translation = this.dictionary[template] || template;
 
         return translation.replace(
-            /{([^}]+)}/g,
+            /{([^{}]+)}/g,
             (_, key: string) => (replacements || {})[key] ?? `{${key}}`,
         );
     }
