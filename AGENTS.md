@@ -123,7 +123,7 @@ Configured at the root: **ESLint** (`eslint.config.mjs`, flat config — typescr
 - **Legacy locale codes.** Older plugin versions persisted JS-identifier keys (`pt_br`, `nl_nl`, `zh_Hans`, `zh_Hant`); the library uses BCP-47 (`pt-br`, …). `client/language/LanguagePreference.js` maps the legacy keys so a previously saved selection keeps working. `apps/camunda-modeler-i18n-plugin/test/unit/language-preference.spec.mjs` guards it.
 - **No duplicate keys / key parity / placeholders** are enforced in the library by `packages/translations/test/locales.spec.ts`. A key repeated across a locale's four files is silently shadowed by the barrel spread; the test keeps duplicates at zero.
 - **`apps/camunda-modeler-i18n-plugin/dist/` is committed.** After changing plugin _or_ library source, run `npm run build` and commit the updated `dist/client.js` (webpack inlines the library into it). CI's `build` job rebuilds and fails on a stale `apps/camunda-modeler-i18n-plugin/dist/`. Reproducibility rests on the lockfile (which is why the transitive `@emotion` versions react-select pulls in are pinned there).
-- **Node 24 everywhere (24.15 minimum for development).** Active LTS, selected by `.nvmrc` and used by every workflow. Babel 8 and jsdom 30 require recent Node 24 releases. No version matrix on purpose: the shipped bundle is webpack output running inside Electron, so a user's Node version never enters into it.
+- **Node 26 everywhere (24.15 minimum for development).** Active LTS, selected by `.nvmrc` and used by every workflow. Babel 8 and jsdom 30 require recent Node 24 releases. No version matrix on purpose: the shipped bundle is webpack output running inside Electron, so a user's Node version never enters into it.
 
 ## Build & Deploy for Local Testing
 
