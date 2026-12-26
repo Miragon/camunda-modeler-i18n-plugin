@@ -55,10 +55,10 @@
         "eslint": "10.17.0",
         "eslint-config-prettier": "10.2.0",
         "globals": "17.15.0",
-        "knip": "6.55.0",
-        "prettier": "3.10.2",
+        "knip": "6.57.0",
+        "prettier": "3.10.3",
         "typescript": "6.0.3",
-        "typescript-eslint": "8.75.0"
+        "typescript-eslint": "8.76.0"
     },
     "overrides": {
         "@bpmn-io/properties-panel": "3.48.0",
